@@ -16,7 +16,7 @@
 
 1. 把 `skills/muse-active-learning/` 整个文件夹复制到 Muse 的 skills 目录。
 2. 把 `skills/muse-active-learning/templates/AGENTS-snippet.md` 的内容加进全局的 `AGENTS.md`。
-3. （可选）把 `templates/方法.md` 复制到 `memory/方法.md`，作为方法库的起点。
+3. （可选）如果 `memory/方法.md` 尚不存在，把 `skills/muse-active-learning/templates/方法.md` 复制到 `memory/方法.md`，作为方法库的起点。
 
 也可以直接把这个仓库链接发给 Muse，让它自己安装：
 
