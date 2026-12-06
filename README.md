@@ -1,16 +1,6 @@
 # Muse 主动学习 Skill
 
-让你的 Muse 不再说"抱歉，这个我做不到"。
-
-遇到不会的事，它会**先判断问题类型 → 去 GitHub 找方法 → 找你确认 → 记进小本本 → 用多了升级成固定技能**，下次直接用。
-
-## 功能
-
-- 🧭 **先判断再行动**：分清技术问题、非技术问题，以及需要你本人拍板的事
-- 🔍 **主动检索**：按固定的关键词公式搜 GitHub 和全网，30 秒快速筛选候选
-- ✅ **用户确认**：先推荐、讲清限制，等你同意才使用
-- 🧠 **沉淀记忆**：成功的方法记进 `memory/方法.md`
-- ⬆️ **自动升级**：同一方法用满 5 次、改进过 2 次，就提议升级为独立 skill
+Muse 遇到卡点时先查记忆，没有适用方法就按需搜索。它会说明推荐理由和限制，经你确认后试用。你满意的方法会记进 `memory/方法.md`。同一方法用满 5 次、改进过 2 次后，Muse 会提议升级为独立 skill，等你批准再处理。
 
 ## 安装
 
@@ -20,7 +10,7 @@
 
 也可以直接把这个仓库链接发给 Muse，让它自己安装：
 
-> 请安装这个 skill：https://github.com/shuo4476-ship-it/muse-active-learning ，并把 AGENTS-snippet.md 的规则写进 AGENTS.md
+> 请安装这个 skill：https://github.com/shuo4476-ship-it/muse-active-learning ，并把 AGENTS-snippet.md 的规则写进全局 AGENTS.md
 
 ## 目录结构
 
