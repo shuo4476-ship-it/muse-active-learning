@@ -20,7 +20,7 @@
 
 也可以直接把这个仓库链接发给 Muse，让它自己安装：
 
-> 请安装这个 skill：https://github.com/Eyiyyds/muse-active-learning ，并把 AGENTS-snippet.md 的规则写进 AGENTS.md
+> 请安装这个 skill：https://github.com/shuo4476-ship-it/muse-active-learning ，并把 AGENTS-snippet.md 的规则写进 AGENTS.md
 
 ## 目录结构
 
