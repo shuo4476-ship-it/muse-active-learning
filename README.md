@@ -2,12 +2,6 @@
 
 Muse 遇到卡点时先查记忆，没有适用方法就按需搜索。它会说明推荐理由和限制，经你确认后试用。你满意的方法会记进 `memory/方法.md`。同一方法用满 5 次、改进过 2 次后，Muse 会提议升级为独立 skill，等你批准再处理。
 
-## 2000人MuseAi交流群
-
-「Muse | AI黑科技分享」QQ群号为 **`603224798`**。用 QQ 扫码或搜索群号加入。
-
-<a href="assets/muse-ai-qq-group.jpg"><img src="assets/muse-ai-qq-group.jpg" alt="QQ群 603224798 入群二维码" width="280"></a>
-
 ## 安装
 
 1. 把 `skills/muse-active-learning/` 整个文件夹复制到 Muse 的 skills 目录。
@@ -27,6 +21,12 @@ skills/muse-active-learning/
     ├── AGENTS-snippet.md    # 加进 AGENTS.md 的强制路由规则
     └── 方法.md               # 记忆方法库模板
 ```
+
+## 2000人MuseAi交流群
+
+「Muse | AI黑科技分享」QQ群号为 **`603224798`**。用 QQ 扫码或搜索群号加入。
+
+<a href="assets/muse-ai-qq-group.jpg"><img src="assets/muse-ai-qq-group.jpg" alt="QQ群 603224798 入群二维码" width="280"></a>
 
 ## 致谢
 
