@@ -24,11 +24,11 @@ skills/muse-active-learning/
 
 ## 2000人MuseAi交流群
 
-「Muse | AI黑科技分享」QQ群号为 **`603224798`**。用 QQ 扫码或搜索群号加入。
+「Ai | 黑科技分享3群」QQ群号为 **`747854011`**。用 QQ 扫码或搜索群号加入。
 
 申请入群时，请在备注里填写 **Github**。
 
-<a href="assets/muse-ai-qq-group.jpg"><img src="assets/muse-ai-qq-group.jpg" alt="QQ群 603224798 入群二维码" width="280"></a>
+<a href="assets/muse-ai-qq-group.png"><img src="assets/muse-ai-qq-group.png" alt="QQ群 747854011 入群二维码" width="280"></a>
 
 ## 致谢
 
